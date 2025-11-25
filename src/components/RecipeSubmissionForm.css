@@ -1,0 +1,38 @@
+body {
+    background-color: #b8b8f1;
+}
+form { 
+    background-color: #28282b; 
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px; 
+    margin: 0 auto; 
+    display: grid; 
+    gap: 12px; 
+}
+form input, textarea, select {
+    background-color: #4a4a64;
+}
+label { 
+    display: flex; 
+    flex-direction: column; 
+}
+.ingredient-row { 
+    display: flex; 
+    gap: 8px; 
+    align-items: center; 
+}
+.error { 
+    color: rgba(255, 0, 0, 0.801); 
+    font-size: 0.85rem; 
+}
+.recipe-card { 
+    border: 1px solid #ddd; 
+    padding: 12px; 
+    margin-top: 16px; 
+    border-radius: 8px; 
+}
+button[disabled] { 
+    opacity: 0.6; 
+    cursor: not-allowed; 
+}
